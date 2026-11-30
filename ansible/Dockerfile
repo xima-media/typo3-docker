@@ -22,6 +22,7 @@ RUN apk update \
         shellcheck \
         openssh \
         rsync \
+        cloud-init \
         # Ansible
         ansible sshpass py3-passlib py3-netaddr
 
