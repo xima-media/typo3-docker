@@ -24,7 +24,7 @@ RUN apk update \
         rsync \
         cloud-init \
         # Ansible
-        ansible sshpass py3-passlib py3-netaddr
+        ansible ansible-lint sshpass py3-passlib py3-netaddr
 
 # Install Ansible collections
 COPY ./requirements.yml /tmp/requirements.yml
