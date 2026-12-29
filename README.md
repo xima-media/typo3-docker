@@ -15,7 +15,7 @@ These images are just like the original [composer images](https://hub.docker.com
 
 ## Ansible
 
-Debian stable image with packages for ansible provisioning.
+Alpine image with packages for ansible provisioning. The Ansible collections come from the apk package `ansible`, collections it does not provide in the required version are installed from their git tags on GitHub ([./ansible/requirements.yml](./ansible/requirements.yml)), not from Ansible Galaxy.
 
 ## Playwright
 
