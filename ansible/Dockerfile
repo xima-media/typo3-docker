@@ -26,7 +26,7 @@ RUN apk update \
         # Ansible
         ansible ansible-lint sshpass py3-passlib py3-netaddr
 
-# Install Ansible collections
+# Install the Ansible collections the apk package lacks (from GitHub, not Ansible Galaxy)
 COPY ./requirements.yml /tmp/requirements.yml
 RUN ansible-galaxy install -v -r /tmp/requirements.yml \
     && rm /tmp/requirements.yml

@@ -1,9 +1,8 @@
+# Collections that the apk package "ansible" does not provide in the required version, installed from their git
+# tags on GitHub instead of Ansible Galaxy. All other collections (ansible.posix, ansible.utils, ansible.mysql,
+# community.general, community.crypto, community.docker, ...) come from the apk package.
 collections:
-  - ansible.posix
-  - ansible.utils
-  - ansible.mysql
-  - community.general
-  - community.crypto
-  - community.docker
-  - name: community.proxmox
-    version: ">=2.1.0,<3.0.0"
+  # Alpine 3.24 ships 2.0.0, which lacks e.g. proxmox_storage "update". Remove once apk provides >=2.1.0
+  - name: https://github.com/ansible-collections/community.proxmox.git
+    type: git
+    version: "2.1.0"
