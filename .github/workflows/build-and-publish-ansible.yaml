@@ -35,6 +35,7 @@ jobs:
 
       - name: Test and get Ansible version
         run: |
+          docker run --rm ghcr.io/xima-media/ansible:test ansible-galaxy collection list
           ANSIBLE_VERSION="$(docker run --rm ghcr.io/xima-media/ansible:test ansible --version | grep -oP '(?<=\[core\s)\d+\.\d+\.\d+(?=\])')"
           echo "$ANSIBLE_VERSION"
           echo "ANSIBLE_VERSION=$ANSIBLE_VERSION" >> $GITHUB_ENV
